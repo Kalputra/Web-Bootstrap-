@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K Store</title>
+    <link rel="stylesheet" href="bootstrap-5.3.3-dist/css/bootstrap.min.css">
+    <script src="bootstrap-5.3.3-dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="bootstrap-5.3.3-dist/css/bootstrap-icons.css">
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+        .sidebar {
+            width: 120px;
+            height: 100vh;
+            background: #fff;
+            box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            top: 0;
+            left: 0;
+            padding-top: 20px;
+            text-align: center;
+        }
+        .sidebar a {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            padding: 15px 0;
+            margin-bottom: 10px;
+        }
+        .sidebar a img {
+            width: 40px;
+            height: 40px;
+            margin-bottom: 5px;
+        }
+        .sidebar a.active {
+            background: linear-gradient(to bottom, #ffffff, #e0e0ff);
+            font-weight: bold;
+            border-left: 4px solid blue;
+        }
+        .sidebar a:hover {
+            background-color: #dbdddf;
+        }
+        .navbar {
+            margin-left: 120px;
+            width: calc(100% - 120px);
+        }
+        .content {
+            margin-left: 140px;
+            margin-top: 80px;
+            padding: 30px;
+        }
+        .btn-masuk {
+            border: 2px solid #0d6efd;
+            border-radius: 30px;
+            padding: 5px 20px;
+            background: none;
+            color: #044ebd;
+            font-weight: bold;
+        }
+        .btn-masuk:hover {
+            background: #0d6efd;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <a href="Home KG.html">
+            <img src="images-removebg-preview.png">
+            Home
+        </a>
+        <a href="Transaksi.html">
+            <img src="153914087-ticket-icon-on-white-background-vector-illustration-removebg-preview.png">
+            Transaksi
+        </a>
+        <a href="Promo.html" class="active">
+            <img src="Cuplikan_layar_2025-02-06_090718-removebg-preview.png">
+            Promo
+        </a>
+        <a href="Hadiahku.html">
+            <img src="gift-card-removebg-preview.png">
+            Hadiahku
+        </a>
+    </div>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand d-flex align-items-center" href="Home KG.html">
+                <img src="Cuplikan_layar_2025-02-07_204135-removebg-preview.png" width="40" height="40" class="me-2">
+                PutraZone
+            </a>            
+                <input class="form-control me-2" type="search" placeholder="Cari Game..." aria-label="Search">
+                <button class="btn btn-outline-primary" type="submit">🔍</button>
+            </form>
+            <button class="btn btn-masuk ms-3" data-bs-toggle="modal" data-bs-target="#loginModal">Masuk</button>
+        </div>
+    </nav>
+    <div class="content">
+        <h2></h2>
+        <p></p>
+    </div>
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="loginModalLabel">Masuk</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <p><i class="bi bi-clipboard-check text-success"></i> Bisa pantau & simpan transaksi</p>
+                    <p><i class="bi bi-tag text-danger"></i> Lebih dulu tau info promo seru</p>
+                    <p><i class="bi bi-headset text-primary"></i> Mudah hubungi bantuan jika ada kendala</p>
+                    
+                    <div class="form-check text-start my-3">
+                        <input class="form-check-input" type="checkbox" id="termsCheck">
+                        <label class="form-check-label" for="termsCheck">
+                            Dengan masuk ke PutraZone, kamu menyetujui <a href="#">Syarat dan Ketentuan</a> serta <a href="#">Kebijakan Privasi</a>
+                        </label>
+                    </div>
+                    <button class="btn btn-outline-primary w-100 my-2">
+                        <i class="bi bi-google"></i> Masuk dengan Google
+                    </button>
+                    <button class="btn btn-outline-secondary w-100">
+                        <i class="bi bi-facebook"></i> Masuk dengan Facebook
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
